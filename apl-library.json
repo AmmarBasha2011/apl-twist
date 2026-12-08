@@ -1,0 +1,20 @@
+{
+  "name": "twist",
+  "package": "twist",
+  "version": "1.0.0",
+  "title": "مكتبة twist — مكتبة twist للغة APL للغة APL",
+  "description": "مكتبة twist للغة APL. كلمات عربية للغة APL تلف حزمة twist.",
+  "entry": "twist_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "twist"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "twist"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-twist"
+}
