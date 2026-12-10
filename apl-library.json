@@ -3,7 +3,7 @@
  "package": "twist",
  "version": "1.0.0",
  "title": "مكتبة twist للغة APL",
- "description": "مكتبة twist للغة APL. كلمات عربية للغة APL تلف حزمة twist.",
+ "description": "بناء أنظمة موزّعة سريعة بأسماء عربية: الدفعات والاتصالات.",
  "entry": "twist_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
